@@ -6,41 +6,45 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "hsl(222 47% 5%)",
-        foreground: "hsl(210 40% 98%)",
-        card: "hsl(222 40% 8% / <alpha-value>)",
-        border: "hsl(217 33% 20%)",
+        background: "hsl(265 45% 5%)",
+        foreground: "hsl(280 20% 98%)",
+        card: "hsl(266 40% 8% / <alpha-value>)",
+        border: "hsl(272 35% 22%)",
         primary: {
-          DEFAULT: "hsl(190 95% 55%)",
-          foreground: "hsl(222 47% 5%)",
+          DEFAULT: "hsl(270 91% 65%)",
+          foreground: "hsl(265 45% 6%)",
         },
         secondary: {
-          DEFAULT: "hsl(217 33% 17%)",
-          foreground: "hsl(210 40% 98%)",
+          DEFAULT: "hsl(270 28% 16%)",
+          foreground: "hsl(280 20% 98%)",
         },
         muted: {
-          DEFAULT: "hsl(217 33% 14%)",
-          foreground: "hsl(215 20% 65%)",
+          DEFAULT: "hsl(270 24% 13%)",
+          foreground: "hsl(272 18% 66%)",
         },
         accent: {
-          DEFAULT: "hsl(199 89% 48%)",
-          foreground: "hsl(210 40% 98%)",
+          DEFAULT: "hsl(291 92% 62%)",
+          foreground: "hsl(265 45% 6%)",
         },
         destructive: {
           DEFAULT: "hsl(0 72% 51%)",
-          foreground: "hsl(210 40% 98%)",
+          foreground: "hsl(280 20% 98%)",
         },
+      },
+      fontFamily: {
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+        display: ["var(--font-display)", "var(--font-inter)", "sans-serif"],
       },
       backgroundImage: {
         "grid-pattern":
-          "linear-gradient(to right, hsl(217 33% 20% / 0.3) 1px, transparent 1px), linear-gradient(to bottom, hsl(217 33% 20% / 0.3) 1px, transparent 1px)",
+          "linear-gradient(to right, hsl(272 40% 30% / 0.3) 1px, transparent 1px), linear-gradient(to bottom, hsl(272 40% 30% / 0.3) 1px, transparent 1px)",
         "glow-radial":
-          "radial-gradient(circle at 50% 0%, hsl(190 95% 55% / 0.15), transparent 60%)",
+          "radial-gradient(circle at 50% 0%, hsl(270 91% 65% / 0.18), transparent 60%)",
       },
       borderRadius: {
-        lg: "1rem",
-        md: "0.75rem",
-        sm: "0.5rem",
+        lg: "0.375rem",
+        md: "0.25rem",
+        sm: "0.125rem",
       },
       keyframes: {
         float: {

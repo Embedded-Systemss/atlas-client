@@ -31,10 +31,10 @@ export function Sidebar({ isAdmin }: { isAdmin?: boolean }) {
   return (
     <aside className="fixed inset-y-0 left-0 z-40 hidden w-64 flex-col border-r border-border/40 bg-background/80 backdrop-blur-xl lg:flex">
       <div className="flex h-16 items-center gap-2 border-b border-border/40 px-6">
-        <div className="flex h-7 w-7 items-center justify-center rounded-md bg-gradient-to-br from-primary to-accent">
+        <div className="flex h-7 w-7 items-center justify-center rounded-sm bg-gradient-to-br from-primary to-accent shadow-[0_0_16px_-4px] shadow-primary/70">
           <Zap className="h-4 w-4 text-background" />
         </div>
-        <span className="font-bold">Atlas Client</span>
+        <span className="gta-title text-base font-bold">Atlas Client</span>
       </div>
 
       <nav className="flex-1 space-y-1 p-4">
@@ -45,10 +45,10 @@ export function Sidebar({ isAdmin }: { isAdmin?: boolean }) {
               key={item.href}
               href={item.href}
               className={cn(
-                "flex items-center gap-3 rounded-md px-3 py-2.5 text-sm transition-colors",
+                "gta-title flex items-center gap-3 rounded-sm px-3 py-2.5 text-sm font-medium transition-all",
                 active
-                  ? "bg-primary/10 text-primary"
-                  : "text-muted-foreground hover:bg-secondary/50 hover:text-foreground"
+                  ? "border-l-2 border-primary bg-primary text-primary-foreground shadow-[0_0_20px_-6px] shadow-primary/80"
+                  : "border-l-2 border-transparent text-muted-foreground hover:bg-secondary/50 hover:text-foreground"
               )}
             >
               <item.icon className="h-4.5 w-4.5" />
@@ -61,10 +61,10 @@ export function Sidebar({ isAdmin }: { isAdmin?: boolean }) {
           <Link
             href="/dashboard/admin"
             className={cn(
-              "flex items-center gap-3 rounded-md px-3 py-2.5 text-sm transition-colors",
+              "gta-title flex items-center gap-3 rounded-sm px-3 py-2.5 text-sm font-medium transition-all",
               pathname === "/dashboard/admin"
-                ? "bg-destructive/10 text-destructive"
-                : "text-muted-foreground hover:bg-secondary/50 hover:text-foreground"
+                ? "border-l-2 border-destructive bg-destructive text-destructive-foreground shadow-[0_0_20px_-6px] shadow-destructive/80"
+                : "border-l-2 border-transparent text-muted-foreground hover:bg-secondary/50 hover:text-foreground"
             )}
           >
             <ShieldAlert className="h-4.5 w-4.5" />
@@ -76,7 +76,7 @@ export function Sidebar({ isAdmin }: { isAdmin?: boolean }) {
       <div className="border-t border-border/40 p-4">
         <button
           onClick={() => signOut({ callbackUrl: "/" })}
-          className="flex w-full items-center gap-3 rounded-md px-3 py-2.5 text-sm text-muted-foreground hover:bg-secondary/50 hover:text-foreground"
+          className="gta-title flex w-full items-center gap-3 rounded-sm px-3 py-2.5 text-sm font-medium text-muted-foreground transition-all hover:bg-secondary/50 hover:text-foreground"
         >
           <LogOut className="h-4.5 w-4.5" />
           Log out
