@@ -9,41 +9,61 @@
   body {
     @apply bg-background text-foreground antialiased;
   }
+  /* GTA-style: condensed, uppercase, wide-tracked display headings */
+  h1,
+  h2 {
+    font-family: var(--font-display), var(--font-inter), sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+  h3,
+  h4 {
+    font-family: var(--font-display), var(--font-inter), sans-serif;
+    letter-spacing: 0.01em;
+  }
+}
+
+/* GTA-style display helper: condensed uppercase with heavy tracking */
+.gta-title {
+  font-family: var(--font-display), var(--font-inter), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 
 /* Animated background grid used across marketing pages */
 .bg-atlas-grid {
-  background-color: hsl(222 47% 5%);
+  background-color: hsl(265 45% 5%);
   background-image:
-    radial-gradient(circle at 50% -10%, hsl(190 95% 55% / 0.18), transparent 55%),
-    linear-gradient(to right, hsl(217 33% 22% / 0.35) 1px, transparent 1px),
-    linear-gradient(to bottom, hsl(217 33% 22% / 0.35) 1px, transparent 1px);
-  background-size: 100% 100%, 48px 48px, 48px 48px;
+    radial-gradient(circle at 50% -10%, hsl(270 91% 65% / 0.2), transparent 55%),
+    radial-gradient(circle at 85% 20%, hsl(291 92% 62% / 0.12), transparent 45%),
+    linear-gradient(to right, hsl(272 40% 32% / 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, hsl(272 40% 32% / 0.35) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
 }
 
 /* Glassmorphism utility */
 .glass {
-  background: linear-gradient(180deg, hsl(222 40% 12% / 0.6), hsl(222 40% 8% / 0.4));
+  background: linear-gradient(180deg, hsl(266 40% 12% / 0.6), hsl(266 40% 8% / 0.4));
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid hsl(217 33% 25% / 0.5);
+  border: 1px solid hsl(272 35% 28% / 0.5);
 }
 
 /* Floating ambient particles (pure CSS, no canvas dependency) */
 .particle {
   position: absolute;
   border-radius: 9999px;
-  background: radial-gradient(circle, hsl(190 95% 65% / 0.9), transparent 70%);
+  background: radial-gradient(circle, hsl(270 91% 72% / 0.9), transparent 70%);
   filter: blur(1px);
   animation: particle-drift linear infinite;
 }
 
 ::selection {
-  background: hsl(190 95% 55% / 0.35);
+  background: hsl(270 91% 65% / 0.35);
 }
 
 /* Scrollbar theming */
 ::-webkit-scrollbar { width: 10px; }
-::-webkit-scrollbar-track { background: hsl(222 47% 6%); }
-::-webkit-scrollbar-thumb { background: hsl(217 33% 22%); border-radius: 9999px; }
-::-webkit-scrollbar-thumb:hover { background: hsl(190 60% 30%); }
+::-webkit-scrollbar-track { background: hsl(265 45% 6%); }
+::-webkit-scrollbar-thumb { background: hsl(272 35% 24%); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: hsl(270 60% 40%); }
